@@ -9,12 +9,16 @@ Ryansyah Firman Muhamad
 - Node.js + NPM
 - PostgreSQL
 
+## Login Aplikasi
+- Username : admin@titipsewa.com
+- Password : 12345678
+
 ## Cara Instalasi
 
 ```bash
 # 1. Clone repo
 git clone https://github.com/prydeee/test_web_dev_final.git
-cd titip-sewa-app
+cd test_web_dev_final
 
 # 2. Install PHP dependency
 composer install
